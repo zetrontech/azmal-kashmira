@@ -1,0 +1,47 @@
+/* Azmal & Kashmira: Bismillah, family blocks, picture motion, credit. */
+.ak-bismillah{font-family:"Noto Naskh Arabic","Geeza Pro",serif;font-size:clamp(1.65rem,7.4vw,2.4rem);line-height:1.9;margin:0;color:#F3E2B3;direction:rtl}
+.ak-bismillah-en{font-family:var(--font-display);font-style:italic;font-size:.86rem;line-height:1.35;margin:2px 0 0}
+.hero-content{padding-top:76px;padding-bottom:40px}
+.hero-content .scroll-cue{margin-top:30px}
+.couple-names small:empty{display:none}
+.couple-names .name-ampersand{font-size:1.7rem}
+.welcome-shell{text-align:center}
+.welcome-copy p.ak-blessing{font-family:var(--font-display);font-style:italic;font-size:1.12rem;line-height:1.5;color:#805634;margin:0 auto 26px;max-width:30rem}
+.welcome-copy p.ak-hosts{font-family:var(--font-display);font-size:1.7rem;font-weight:600;line-height:1.25;color:var(--plum);margin:0 0 14px}
+.welcome-copy p.ak-invite,.welcome-copy p.ak-solicit{font-family:var(--font-display);font-size:1.1rem;line-height:1.55;color:#634b3b;margin:0 auto;max-width:30rem}
+.welcome-copy h2{margin:18px 0 28px}
+.ak-couple{border:1px solid color-mix(in srgb,var(--champagne) 60%,transparent);border-radius:140px 140px 6px 6px;background:rgba(255,252,246,.65);max-width:340px;margin:0 auto;padding:46px 18px 30px}
+.welcome-copy .ak-couple p{margin:0}
+.welcome-copy .ak-couple p.ak-name{font-family:var(--font-script);font-size:3rem;line-height:1.1;color:#95613c}
+.welcome-copy .ak-couple p.ak-role{font-family:var(--font-body);font-size:.66rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#805634;line-height:1.6}
+.welcome-copy .ak-couple p.ak-with{font-family:var(--font-display);font-style:italic;font-size:1.2rem;color:#906a36;margin:12px 0 8px}
+.welcome-copy .ak-couple p.ak-parents{font-family:var(--font-display);font-style:italic;font-size:1rem;color:#634b3b;margin-top:8px;line-height:1.4}
+.ak-and{display:flex;align-items:center;justify-content:center;gap:14px;margin:22px 0;font-family:var(--font-script);font-size:2.2rem;color:#906a36}
+.ak-and::before,.ak-and::after{content:"";width:46px;height:1px;background:color-mix(in srgb,var(--champagne) 70%,transparent)}
+.welcome-copy p.ak-solicit{margin-top:34px}
+.ak-solicit strong{display:block;margin-top:10px;font-weight:700;color:var(--plum)}
+.timeline article p:empty{display:none}
+.event-list{grid-template-columns:1fr!important;max-width:420px;margin-inline:auto}
+.venue-card::after{background:linear-gradient(rgba(50,33,21,.64),rgba(50,33,21,.88)),url('../images/opening-poster-v3.webp') center 40%/cover}
+.closing-arch p.ak-regards{font-family:var(--font-display);font-size:1.25rem;font-weight:600;line-height:1.5;color:var(--plum);margin:6px 0 14px}
+.ak-regards em{font-size:.95rem;font-weight:400;opacity:.8}
+.closing-arch p.ak-family{font-family:var(--font-display);font-style:italic;font-size:1rem;color:var(--plum);margin:0 auto 26px;max-width:18rem}
+.amber-editorial-slide img{object-position:center!important;animation:ak-drift 11s ease-in-out infinite alternate;transform-origin:50% 35%}
+.amber-editorial-slide:nth-child(2) img{animation-delay:-4s}
+.amber-editorial-slide:nth-child(3) img{animation-delay:-8s}
+@keyframes ak-drift{from{transform:scale(1)}to{transform:scale(1.09)}}
+.ak-petals{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.ak-petals i{position:absolute;top:-6%;width:11px;height:14px;border-radius:80% 0 80% 20%;background:linear-gradient(135deg,#fff3e6,#f2b9a0);opacity:0;animation:ak-fall 9s linear infinite}
+.ak-petals i:nth-child(1){left:8%;animation-delay:0s}
+.ak-petals i:nth-child(2){left:22%;animation-delay:-5.5s;animation-duration:11s}
+.ak-petals i:nth-child(3){left:38%;animation-delay:-2.2s;animation-duration:8s}
+.ak-petals i:nth-child(4){left:55%;animation-delay:-7s;animation-duration:12s}
+.ak-petals i:nth-child(5){left:68%;animation-delay:-3.8s}
+.ak-petals i:nth-child(6){left:81%;animation-delay:-6.4s;animation-duration:10s}
+.ak-petals i:nth-child(7){left:92%;animation-delay:-1.3s;animation-duration:13s}
+@keyframes ak-fall{0%{top:-6%;opacity:0;transform:translateX(0) rotate(0)}10%{opacity:.85}85%{opacity:.7}100%{top:104%;opacity:0;transform:translateX(34px) rotate(320deg)}}
+.amber-editorial-slide figcaption{z-index:2}
+@media (prefers-reduced-motion:reduce){.ak-petals{display:none}.amber-editorial-slide img{animation:none}}
+.zt-credit-wrap{background:#f5e9da;text-align:center}
+.zt-credit{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:22px 12px 28px;font:600 10px/1 system-ui,-apple-system,sans-serif;text-transform:uppercase;letter-spacing:.2em;color:#61452f;text-decoration:none}
+.zt-credit svg{color:#1f9e50}
