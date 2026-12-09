@@ -46,3 +46,4 @@
 .zt-credit{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:22px 12px 28px;font:600 10px/1 system-ui,-apple-system,sans-serif;text-transform:uppercase;letter-spacing:.2em;color:#61452f;text-decoration:none}
 .zt-credit svg{color:#1f9e50}
 @media (min-width:900px){.amber-editorial-slide.ak-clone{display:none}}
+.ak-regards strong{font-weight:700;font-size:1.02rem;letter-spacing:.01em;color:var(--plum)}
