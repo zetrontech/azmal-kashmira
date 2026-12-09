@@ -9,7 +9,7 @@ window.INVITATION_CONFIG = {
     "bride": {
       "name": "Kashmira",
       "relation": "Advocate · Daughter of",
-      "parents": "Mr. & Mrs. Zakir Mansoori, Kukshi"
+      "parents": "Mrs. & Mr. Zakir Mansoori, Kukshi"
     },
     "groom": {
       "name": "Azmal",
@@ -41,7 +41,7 @@ window.INVITATION_CONFIG = {
   "media": {
     "introVideo": "./assets/video/opening-v3.mp4",
     "introPoster": "./assets/images/opening-poster-v3.webp",
-    "music": "./media/nasheed.mp3",
+    "music": "./media/guitar.mp3",
     "gallery": [
       {
         "src": "./media/gallery/01-v2.webp",
